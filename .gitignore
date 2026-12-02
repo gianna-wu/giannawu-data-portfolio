@@ -1,0 +1,6 @@
+airbnb-pricing-ml/data/*.csv
+airbnb-pricing-ml/data/*.csv.gz
+airbnb-pricing-ml/data/robustness_output/
+.Rhistory
+.RData
+.DS_Store
