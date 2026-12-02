@@ -4,3 +4,5 @@ airbnb-pricing-ml/data/robustness_output/
 .Rhistory
 .RData
 .DS_Store
+bodyfat-regression/BodyFat.csv
+bodyfat-regression/code/BodyFat.csv
